@@ -3,7 +3,7 @@
   "name": "com.trendstec/reply",
   "title": "Trendstec Reply",
   "description": "AI receptionist for small businesses: website chat, Telegram, rules, leads. Agency keys.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://trendstec.com/developers",
   "remotes": [
     {
@@ -22,5 +22,14 @@
   "repository": {
     "url": "https://github.com/Trendstec/reply-mcp",
     "source": "github"
-  }
+  },
+  "icons": [
+    {
+      "src": "https://trendstec.com/brand/trendstec/favicon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }
