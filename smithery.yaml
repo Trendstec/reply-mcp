@@ -1,0 +1,13 @@
+# Hosted server: Smithery connects to the URL below. No build, no source.
+runtime: "external"
+deploymentUrl: "https://trendstec.com/mcp"
+configSchema:
+  type: object
+  required: ["apiKey"]
+  properties:
+    apiKey:
+      type: string
+      title: "Trendstec Reply API key"
+      description: "Starts with trk_. Create one at https://trendstec.com/app/developers"
+exampleConfig:
+  apiKey: "trk_YOUR_KEY"
