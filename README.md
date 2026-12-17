@@ -1,6 +1,8 @@
-# Trendstec Reply MCP server
+# Trendstec Reply MCP server: AI receptionist, website chat bot and Telegram bot for small businesses
 
-Set up an AI receptionist for a small business from Claude, Cursor or any MCP client.
+Set up an AI receptionist for a small business from Claude, Cursor or any MCP client. A hosted **MCP server** and **REST API** for an AI chatbot that answers a business's **website chat** and **Telegram** from its own prices, hours and FAQs, captures **leads**, and lets **agencies** run every client from one key.
+
+**Keywords:** MCP server, Model Context Protocol, AI receptionist, AI chatbot for small business, website chat widget, Telegram bot, customer support automation, lead capture, agency white-label, Claude Code, Claude Desktop, Cursor.
 
 [Trendstec Reply](https://trendstec.com/reply) answers a business's website chat and Telegram, day and night, from its own prices, hours and FAQs, and captures the leads. This hosted MCP server lets an AI assistant do the whole setup: read the business's website, set its hours and answers, switch on the website chat, connect a Telegram bot and pull the leads. Agencies run every client from one key.
 
@@ -68,6 +70,20 @@ curl https://trendstec.com/api/v1/mcp/status -H "Authorization: Bearer trk_YOUR_
 ## Claude skill
 
 [`skills/trendstec-reply/SKILL.md`](skills/trendstec-reply/SKILL.md) teaches Claude the setup workflow (`/deploy-trendstec-bot`).
+
+## FAQ
+
+**What is the Trendstec Reply MCP server?** A hosted Model Context Protocol server at https://trendstec.com/mcp that lets AI assistants like Claude set up and run Trendstec Reply, an AI receptionist for small businesses.
+
+**Do I need to install anything?** No. It is a remote (Streamable HTTP) server; add the URL and your API key to your MCP client.
+
+**Which channels does it support?** Website chat and Telegram today. Facebook, Instagram, WhatsApp and Google reviews can be saved as drafts until Meta and Google approve them.
+
+**Is it free?** Free start for 7 days with up to 300 AI replies, no card; then 50 a month free, or Starter $190/yr and Pro $490/yr.
+
+**Can agencies manage many clients?** Yes: agency keys create client workspaces and invite each owner to their own dashboard.
+
+Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.trendstec/reply) as `com.trendstec/reply`.
 
 ## Support
 
