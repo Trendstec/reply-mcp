@@ -3,7 +3,7 @@
 Same facts everywhere:
 - Name: Trendstec Reply
 - URL: https://trendstec.com/mcp (Streamable HTTP, hosted, auth: Bearer key)
-- Repo: https://github.com/MylesNdlovu/trendstec-reply-mcp (docs and manifests only)
+- Repo: https://github.com/Trendstec/reply-mcp (docs and manifests only)
 - Docs: https://trendstec.com/developers
 - Category: Customer support / Business tools / Communication
 - Tags: ai-receptionist, chatbot, customer-support, lead-capture, telegram, website-chat, small-business, agency, crm
@@ -25,7 +25,7 @@ Same facts everywhere:
 | 11 | awesome-claude-skills | PR: add the skill | GitHub |
 
 awesome-mcp-servers line:
-- [MylesNdlovu/trendstec-reply-mcp](https://github.com/MylesNdlovu/trendstec-reply-mcp) ☁️ - AI receptionist for small businesses: teach it from a website, set hours and keyword replies, switch on AI website chat and Telegram, pull leads. Agency keys manage client workspaces.
+- [Trendstec/reply-mcp](https://github.com/Trendstec/reply-mcp) ☁️ - AI receptionist for small businesses: teach it from a website, set hours and keyword replies, switch on AI website chat and Telegram, pull leads. Agency keys manage client workspaces.
 
 awesome-claude-skills line:
-- [trendstec-reply](https://github.com/MylesNdlovu/trendstec-reply-mcp/tree/main/skills/trendstec-reply) - Deploy an AI receptionist (website chat + Telegram) for a business from its website, via the Trendstec Reply MCP server.
+- [trendstec-reply](https://github.com/Trendstec/reply-mcp/tree/main/skills/trendstec-reply) - Deploy an AI receptionist (website chat + Telegram) for a business from its website, via the Trendstec Reply MCP server.
