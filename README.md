@@ -19,6 +19,8 @@ claude mcp add --transport http trendstec-reply https://trendstec.com/mcp \
   --header "Authorization: Bearer trk_YOUR_KEY"
 ```
 
+**Cline:** see [llms-install.md](llms-install.md).
+
 **Claude Desktop, Cursor, Windsurf and other MCP clients**
 
 ```json
@@ -50,6 +52,9 @@ Then ask: *"Set up Trendstec Reply for example.com: read the site, open 8 to 5 o
 | `create_client` | Agency: new client workspace |
 | `list_clients` | Agency: client workspaces and usage |
 | `invite_owner` | Agency: emails the client their own dashboard login |
+| `create_webhook` | Sends new leads (`lead.captured`) and incoming messages (`message.received`) to your URL, signed with HMAC-SHA256 |
+| `list_webhooks` | Your webhook subscriptions and their last delivery |
+| `delete_webhook` | Stops a webhook |
 
 ## Channels
 
